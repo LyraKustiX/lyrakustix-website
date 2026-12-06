@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LyraKustiX – Livemitschnitt, Produktion &amp; Audiorestauration</title>
+<meta name="description" content="LyraKustiX: Livemitschnitte von Chor, Orchester, Kammermusik und akustischer Musik vor Ort, Album- und Podcastproduktion in Ton und Bild, Audiorestauration.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.png" type="image/png" sizes="180x180">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<style>
+html,body{margin:0;height:100%;background:#030045}
+body{display:flex;align-items:center;justify-content:center;font-family:"Avenir Next","Avenir","Futura","Century Gothic","Segoe UI",system-ui,sans-serif}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.legal{position:fixed;right:18px;bottom:14px;font-size:13px;letter-spacing:.04em;color:rgba(246,204,60,.6);text-decoration:none;opacity:0;animation:legal 1s ease 7s both}
+.legal:hover,.legal:focus-visible{color:#F6CC3C}
+@keyframes legal{to{opacity:1}}
+</style></head>
+<body>
+<h1 class="sr-only">LyraKustiX – Livemitschnitt, Produktion und Audiorestauration</h1>
+<svg id="hero" style="width:min(100vw,100vh);height:min(100vw,100vh);display:block;margin:auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" role="img" aria-label="LyraKustiX – Logo und Hauptmenü">
+  <style>
+    /* The star is built only from primitives: 5 triangles, 5 straight rays, 5 balls, 1 hub circle.
+       Each one keeps its exact shape for the whole animation; nothing is swapped or cross-faded. */
+    .piece { transform-box: view-box; transform-origin: 56.1882% 42.3039%; }
+    .spike, .arm { opacity: 0; }
+    /* the word mark rises out of the water towards the end */
+    .word { opacity: 0; transform-box: view-box; transform-origin: 51.6% 84.75%; animation: word 10.0s cubic-bezier(.3,.6,.3,1) 1 both; }
+    @keyframes word { 0%, 50.00% { opacity: 0; transform: translateY(28px) scale(.95); } 68.00%, 100% { opacity: 1; transform: translateY(0) scale(1); } }
+    .orb-start { transform-origin: 34.4117% 8.7118%; animation: orbStart 10.0s ease-out 1 both; }
+    .orb-core { animation: orbCore 10.0s ease-out 1 both; }
+    .ray-first { stroke-dasharray: 0 3000; opacity: 0; animation: rayFirst 10.0s linear 1 both; }
+    .north { animation: north 10.0s cubic-bezier(.2,.8,.25,1) 1 both; }
+    .east { animation: east 10.0s cubic-bezier(.2,.8,.25,1) 1 both; }
+    .south-east { animation: southEast 10.0s cubic-bezier(.2,.8,.25,1) 1 both; }
+    .south-west { animation: southWest 10.0s cubic-bezier(.2,.8,.25,1) 1 both; }
+    .west { animation: west 10.0s cubic-bezier(.2,.8,.25,1) 1 both; }
+    .arm-north-east { animation: armNorthEast 10.0s cubic-bezier(.2,.8,.25,1) 1 both; }
+    .arm-south-east { animation: armSouthEast 10.0s cubic-bezier(.2,.8,.25,1) 1 both; }
+    .arm-south { animation: armSouth 10.0s cubic-bezier(.2,.8,.25,1) 1 both; }
+    .arm-west { animation: armWest 10.0s cubic-bezier(.22,.61,.36,1) 1 both; }
+    @keyframes orbStart { 0% { transform: scale(.06); } 10.12%, 100% { transform: scale(1); } }
+    @keyframes orbCore { 0% { transform: scale(.06); } 13.8%, 100% { transform: scale(1); } }
+    /* first ray: drawn from its ball to the hub */
+    @keyframes rayFirst { 0%, 2.295% { opacity: 0; stroke-dasharray: 0 3000; } 2.3% { opacity: 1; stroke-dasharray: 0 3000; } 6.762%, 100% { opacity: 1; stroke-dasharray: 800.6 3000; } }
+    @keyframes north { 0%, 8.74% { opacity: 0; transform: rotate(145deg) scale(.035); } 11.04% { opacity: 1; } 23.92%, 100% { opacity: 1; transform: rotate(0) scale(1); } }
+    @keyframes east { 0%, 12.42% { opacity: 0; transform: rotate(78deg) scale(.035); } 14.72% { opacity: 1; } 26.22%, 100% { opacity: 1; transform: rotate(0) scale(1); } }
+    @keyframes southEast { 0%, 6.9% { opacity: 0; transform: rotate(0) scale(.035); } 9.66% { opacity: 1; } 22.08%, 100% { opacity: 1; transform: rotate(0) scale(1); } }
+    @keyframes southWest { 0%, 16.56% { opacity: 0; transform: rotate(-84deg) scale(.035); } 18.86% { opacity: 1; } 28.98%, 100% { opacity: 1; transform: rotate(0) scale(1); } }
+    @keyframes west { 0%, 20.24% { opacity: 0; transform: rotate(-145deg) scale(.035); } 22.54% { opacity: 1; } 29.44%, 100% { opacity: 1; transform: rotate(0) scale(1); } }
+    @keyframes armNorthEast { 0%, 17.94% { opacity: 0; transform: rotate(101deg) scale(.035); } 20.24% { opacity: 1; } 29.44%, 100% { opacity: 1; transform: rotate(0) scale(1); } }
+    @keyframes armSouthEast { 0%, 21.62% { opacity: 0; transform: rotate(31deg) scale(.035); } 23.92% { opacity: 1; } 29.9%, 100% { opacity: 1; transform: rotate(0) scale(1); } }
+    @keyframes armSouth { 0%, 25.3% { opacity: 0; transform: rotate(-43deg) scale(.035); } 27.6% { opacity: 1; } 30.36%, 100% { opacity: 1; transform: rotate(0) scale(1); } }
+    /* last ray: starts together with the south ray, floats in slowly (ease-out) */
+    @keyframes armWest { 0%, 25.3% { opacity: 0; transform: rotate(-107deg) scale(.035); } 26.68% { opacity: 1; } 33.58%, 100% { opacity: 1; transform: rotate(0) scale(1); } }
+    /* menu: rises out of the water in the same way as the word mark, one item after another, top to bottom */
+    .mi-in { opacity: 0; transform-box: fill-box; transform-origin: 100% 60%; animation: mi 1.8s cubic-bezier(.3,.6,.3,1) var(--d) 1 both; }
+    @keyframes mi { 0% { opacity: 0; transform: translateY(28px) scale(.95); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
+    .mi text { font-family: "Avenir Next","Avenir","Futura","Century Gothic","Segoe UI",system-ui,sans-serif; font-size: 70px; font-weight: 500; letter-spacing: 1.5px; fill: #F6CC3C; }
+    .mi .hit { fill: transparent; }
+    .mi .dot { fill: #F6CC3C; transform-box: fill-box; transform-origin: center; transform: scale(0); transition: transform .45s cubic-bezier(.2,.8,.25,1); }
+    .mi .lbl { transition: transform .45s cubic-bezier(.2,.8,.25,1); }
+    .mi:hover .dot, .mi:focus-visible .dot { transform: scale(1); }
+    .mi:hover .lbl, .mi:focus-visible .lbl { transform: translateX(-14px); }
+    .mi:focus { outline: none; }
+    .mi:focus-visible .hit { stroke: rgba(246,204,60,.5); stroke-width: 3; }
+  </style>
+  <defs>
+    <filter id="wf0" x="-20%" y="-80%" width="140%" height="260%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.045" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="wf1" x="-20%" y="-80%" width="140%" height="260%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.045" numOctaves="2" seed="10"/><feDisplacementMap in="SourceGraphic" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="wf2" x="-20%" y="-80%" width="140%" height="260%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.045" numOctaves="2" seed="17"/><feDisplacementMap in="SourceGraphic" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="wf3" x="-20%" y="-80%" width="140%" height="260%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.045" numOctaves="2" seed="24"/><feDisplacementMap in="SourceGraphic" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="wf4" x="-20%" y="-80%" width="140%" height="260%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.045" numOctaves="2" seed="31"/><feDisplacementMap in="SourceGraphic" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter>
+  </defs>
+  <rect width="2000" height="2000" fill="#030045"/>
+  <g id="clean">
+  <path class="word" fill="#F6CC3C" d="M 1496.0 1754.5 L 1485.0 1753.5 L 1471.0 1748.5 L 1461.5 1740.0 L 1457.5 1732.0 L 1454.5 1715.0 L 1454.5 1615.0 L 1434.5 1614.0 L 1434.5 1579.0 L 1454.5 1578.0 L 1454.5 1544.0 L 1494.0 1518.5 L 1495.5 1519.0 L 1495.5 1577.0 L 1497.0 1578.5 L 1524.5 1579.0 L 1524.5 1614.0 L 1495.5 1615.0 L 1496.5 1709.0 L 1502.0 1715.5 L 1505.0 1716.5 L 1516.0 1715.5 L 1524.0 1712.5 L 1527.5 1739.0 L 1527.5 1747.0 L 1526.0 1748.5 L 1513.0 1752.5 L 1496.0 1754.5 Z M 1610.0 1567.5 L 1569.5 1567.0 L 1570.0 1525.5 L 1610.5 1526.0 L 1610.0 1567.5 Z M 1076.0 1786.5 L 1020.0 1786.5 L 960.0 1675.5 L 924.5 1714.0 L 924.5 1786.0 L 880.5 1786.0 L 881.0 1549.5 L 924.5 1550.0 L 925.0 1653.5 L 1013.0 1549.5 L 1071.5 1550.0 L 990.5 1641.0 L 990.5 1643.0 L 1076.0 1786.5 Z M 372.0 1793.5 L 219.5 1793.0 L 220.0 1557.5 L 262.5 1558.0 L 262.5 1752.0 L 264.0 1753.5 L 372.0 1753.5 L 372.0 1793.5 Z M 1844.0 1804.5 L 1792.0 1804.5 L 1744.0 1723.5 L 1741.5 1725.0 L 1695.0 1804.5 L 1642.5 1804.0 L 1716.5 1681.0 L 1652.5 1574.0 L 1650.0 1567.5 L 1700.0 1567.5 L 1744.0 1643.5 L 1787.0 1567.5 L 1837.5 1568.0 L 1772.5 1678.0 L 1770.5 1684.0 L 1844.0 1804.5 Z M 1354.0 1763.5 L 1324.0 1763.5 L 1309.0 1760.5 L 1298.0 1756.5 L 1288.0 1750.5 L 1274.5 1737.0 L 1266.5 1723.0 L 1263.5 1714.0 L 1265.0 1710.5 L 1304.0 1704.5 L 1308.5 1716.0 L 1317.0 1725.5 L 1322.0 1728.5 L 1334.0 1731.5 L 1344.0 1731.5 L 1357.0 1728.5 L 1367.5 1720.0 L 1368.5 1708.0 L 1363.0 1701.5 L 1352.0 1697.5 L 1329.0 1692.5 L 1297.0 1681.5 L 1288.0 1676.5 L 1273.5 1660.0 L 1268.5 1640.0 L 1271.5 1619.0 L 1277.5 1608.0 L 1287.0 1597.5 L 1307.0 1587.5 L 1326.0 1584.5 L 1347.0 1584.5 L 1361.0 1586.5 L 1374.0 1590.5 L 1382.0 1594.5 L 1392.5 1604.0 L 1397.5 1611.0 L 1404.5 1627.0 L 1403.0 1630.5 L 1366.0 1637.5 L 1360.5 1626.0 L 1354.0 1620.5 L 1346.0 1617.5 L 1334.0 1616.5 L 1316.0 1619.5 L 1307.5 1628.0 L 1308.5 1636.0 L 1313.0 1640.5 L 1319.0 1643.5 L 1363.0 1655.5 L 1391.0 1667.5 L 1402.5 1678.0 L 1407.5 1687.0 L 1410.5 1701.0 L 1410.5 1713.0 L 1408.5 1723.0 L 1401.5 1737.0 L 1391.0 1748.5 L 1381.0 1755.5 L 1365.0 1761.5 L 1354.0 1763.5 Z M 764.0 1768.5 L 740.0 1766.5 L 728.0 1761.5 L 718.5 1754.0 L 710.5 1743.0 L 706.5 1733.0 L 704.5 1718.0 L 706.5 1703.0 L 711.5 1691.0 L 716.5 1684.0 L 730.0 1673.5 L 746.0 1667.5 L 790.0 1657.5 L 803.0 1652.5 L 803.5 1644.0 L 801.5 1635.0 L 794.0 1626.5 L 783.0 1623.5 L 769.0 1623.5 L 758.0 1627.5 L 750.5 1636.0 L 747.0 1644.5 L 712.0 1638.5 L 709.5 1636.0 L 716.5 1618.0 L 723.5 1608.0 L 734.0 1598.5 L 742.0 1594.5 L 756.0 1590.5 L 776.0 1588.5 L 803.0 1590.5 L 819.0 1595.5 L 827.0 1600.5 L 835.5 1609.0 L 841.5 1622.0 L 844.5 1650.0 L 844.5 1735.0 L 847.5 1750.0 L 852.5 1764.0 L 812.0 1764.5 L 806.0 1746.5 L 790.0 1759.5 L 780.0 1764.5 L 764.0 1768.5 Z M 1610.0 1762.5 L 1569.5 1762.0 L 1570.0 1590.5 L 1610.5 1591.0 L 1610.0 1762.5 Z M 1141.0 1768.5 L 1127.0 1767.5 L 1109.0 1760.5 L 1094.5 1746.0 L 1088.5 1731.0 L 1085.5 1705.0 L 1085.5 1593.0 L 1127.5 1593.0 L 1127.5 1697.0 L 1129.5 1716.0 L 1132.5 1723.0 L 1140.0 1730.5 L 1148.0 1733.5 L 1160.0 1733.5 L 1172.0 1728.5 L 1180.5 1720.0 L 1184.5 1713.0 L 1186.5 1705.0 L 1187.5 1593.0 L 1229.0 1592.5 L 1229.5 1764.0 L 1191.0 1764.5 L 1190.0 1739.5 L 1177.0 1754.5 L 1168.0 1760.5 L 1154.0 1766.5 L 1141.0 1768.5 Z M 613.0 1788.5 L 571.5 1788.0 L 571.5 1618.0 L 610.0 1617.5 L 611.0 1640.5 L 620.5 1626.0 L 628.0 1618.5 L 636.0 1614.5 L 654.0 1613.5 L 662.0 1615.5 L 672.0 1620.5 L 673.5 1624.0 L 661.5 1660.0 L 660.0 1660.5 L 648.0 1654.5 L 634.0 1654.5 L 628.0 1657.5 L 623.5 1662.0 L 617.5 1674.0 L 613.5 1703.0 L 613.0 1788.5 Z M 421.0 1872.5 L 403.0 1872.5 L 390.0 1870.5 L 387.5 1864.0 L 384.5 1835.0 L 408.0 1836.5 L 420.0 1831.5 L 424.5 1827.0 L 430.5 1817.0 L 434.5 1806.0 L 434.5 1801.0 L 375.5 1632.0 L 419.5 1632.0 L 457.0 1752.5 L 493.5 1632.0 L 536.0 1631.5 L 536.5 1634.0 L 532.5 1646.0 L 466.5 1839.0 L 458.5 1853.0 L 449.0 1862.5 L 438.0 1868.5 L 421.0 1872.5 Z M 775.5 1736.0 L 786.0 1732.5 L 792.0 1728.5 L 798.5 1721.0 L 802.5 1710.0 L 803.0 1682.5 L 761.0 1693.5 L 755.0 1696.5 L 748.5 1704.0 L 746.5 1710.0 L 746.5 1717.0 L 751.5 1728.0 L 756.0 1732.5 L 762.0 1735.5 L 775.5 1736.0 Z"/>
+  <line class="ray-first" x1="688.23" y1="174.24" x2="1128.05" y2="843.26" stroke="#F6CC3C" stroke-width="11.0" stroke-linecap="round"/>
+  <circle class="piece orb-start" cx="688.23" cy="174.24" r="30.92" fill="#F6CC3C"/>
+  <polygon class="piece spike north" points="1134.13,399.76 1186.89,793.88 1084.38,773.38" fill="#F6CC3C"/>
+  <polygon class="piece spike east" points="1645.11,659.95 1197.64,890.57 1185.94,792.32" fill="#F6CC3C"/>
+  <polygon class="piece spike south-east" points="1498.81,1418.95 1104.60,930.32 1198.92,888.13" fill="#F6CC3C"/>
+  <polygon class="piece spike south-west" points="737.41,1325.85 1042.42,863.45 1107.64,930.41" fill="#F6CC3C"/>
+  <polygon class="piece spike west" points="568.27,632.45 1086.23,772.28 1042.89,866.16" fill="#F6CC3C"/>
+  <g class="piece arm arm-north-east"><line x1="1125.31" y1="847.59" x2="1812.94" y2="144.63" stroke="#F6CC3C" stroke-width="11.0" stroke-linecap="butt"/><circle cx="1812.94" cy="144.63" r="28.15" fill="#F6CC3C"/></g>
+  <g class="piece arm arm-south-east"><line x1="1122.00" y1="849.60" x2="1727.56" y2="1152.54" stroke="#F6CC3C" stroke-width="11.0" stroke-linecap="butt"/><circle cx="1727.56" cy="1152.54" r="21.89" fill="#F6CC3C"/></g>
+  <g class="piece arm arm-south"><line x1="1122.23" y1="845.83" x2="1037.71" y2="1366.85" stroke="#F6CC3C" stroke-width="11.0" stroke-linecap="butt"/><circle cx="1037.71" cy="1366.85" r="22.43" fill="#F6CC3C"/></g>
+  <g class="piece arm arm-west"><line x1="1124.14" y1="847.43" x2="602.36" y2="992.15" stroke="#F6CC3C" stroke-width="11.0" stroke-linecap="butt"/><circle cx="602.36" cy="992.15" r="20.37" fill="#F6CC3C"/></g>
+  <circle class="piece orb-core" cx="1123.76" cy="846.08" r="21.88" fill="#F6CC3C"/>
+  </g>
+  <g id="menu" role="navigation" aria-label="Hauptmenü">
+    <a class="mi" href="angebot.html"><g class="mi-in" style="--d:3.5s"><rect class="hit" x="40" y="398" width="500" height="118" rx="14"/><g class="lbl"><text x="505" y="480" text-anchor="end">Angebot</text></g><circle class="dot" cx="532" cy="456" r="11"/></g></a>
+    <a class="mi" href="preisliste.html"><g class="mi-in" style="--d:3.8s"><rect class="hit" x="40" y="543" width="500" height="118" rx="14"/><g class="lbl"><text x="505" y="625" text-anchor="end">Preisliste</text></g><circle class="dot" cx="532" cy="601" r="11"/></g></a>
+    <a class="mi" href="audio-video.html"><g class="mi-in" style="--d:4.1s"><rect class="hit" x="40" y="688" width="500" height="118" rx="14"/><g class="lbl"><text x="505" y="770" text-anchor="end">Audio/Video</text></g><circle class="dot" cx="532" cy="746" r="11"/></g></a>
+    <a class="mi" href="kontakt.html"><g class="mi-in" style="--d:4.4s"><rect class="hit" x="40" y="833" width="500" height="118" rx="14"/><g class="lbl"><text x="505" y="915" text-anchor="end">Kontakt</text></g><circle class="dot" cx="532" cy="891" r="11"/></g></a>
+    <a class="mi" href="datenschutz.html"><g class="mi-in" style="--d:4.7s"><rect class="hit" x="40" y="978" width="500" height="118" rx="14"/><g class="lbl"><text x="505" y="1060" text-anchor="end">Datenschutz</text></g><circle class="dot" cx="532" cy="1036" r="11"/></g></a>
+  </g>
+  <script><![CDATA[
+  /* Water ripples: when a ball has come to rest, a ring wave starts at its centre. All shapes are
+     redrawn every frame, each point shifted by the sum of all waves (so the waves interfere).
+     Before the first wave and after the last one has died away, the untouched primitives are shown. */
+  (function () {
+    var svg = document.getElementById('hero');
+    if (!svg || !window.requestAnimationFrame) return;
+    var NS = 'http://www.w3.org/2000/svg', clean = svg.querySelector('#clean');
+    var SRC = [[688.2,174.2,1.953,1],[1812.9,144.6,2.944,1],[1727.6,1152.5,2.990,1],[1037.7,1366.9,3.036,1],[602.4,992.2,3.358,1],[1032,1695,6.0,0.5],[300,456,4.40,0.4],[300,601,4.70,0.4],[300,746,5.00,0.4],[300,891,5.30,0.4],[300,1036,5.60,0.4]];            /* x, y, start time (s), strength of each wave */
+    var D = 10.0;                  /* loop length (s) */
+    var AMP = 17, LAMBDA = 190, SPEED = 560, TRAIN = 420, DECAY = 1.9, R0 = 420;
+    var T0 = SRC[0][2], FADE0 = D - 2.6, T1 = D - 1.2;
+    var ORIGIN = { hub: [1123.76,846.08], nw: [688.23,174.24], word: [1032, 1695] }, STEP = 9, K = 2 * Math.PI / LAMBDA;
+
+    function ring(pts) {            /* closed outline -> densely sampled outline */
+      var out = [];
+      for (var i = 0; i < pts.length; i++) {
+        var a = pts[i], b = pts[(i + 1) % pts.length], n = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / STEP));
+        for (var j = 0; j < n; j++) out.push(a[0] + (b[0] - a[0]) * j / n, a[1] + (b[1] - a[1]) * j / n);
+      }
+      return out;
+    }
+    function circle(c) {
+      var cx = +c.getAttribute('cx'), cy = +c.getAttribute('cy'), r = +c.getAttribute('r'), n = Math.max(48, Math.ceil(2 * Math.PI * r / 2.5)), out = [];
+      for (var i = 0; i < n; i++) out.push(cx + r * Math.cos(2 * Math.PI * i / n), cy + r * Math.sin(2 * Math.PI * i / n));
+      return [out];
+    }
+    function nums(s) { return s.trim().split(/[\s,]+/).map(Number); }
+    var wave = document.createElementNS(NS, 'g'), items = [];
+    wave.style.display = 'none'; svg.appendChild(wave);
+    function add(el, src, kind, data, origin) {
+      var p = document.createElementNS(NS, 'path');
+      if (kind === 'fill') p.setAttribute('fill', src.getAttribute('fill'));
+      else { p.setAttribute('fill', 'none'); p.setAttribute('stroke', src.getAttribute('stroke')); p.setAttribute('stroke-width', src.getAttribute('stroke-width')); p.setAttribute('stroke-linecap', src.getAttribute('stroke-linecap')); p.setAttribute('stroke-linejoin', 'round'); }
+      wave.appendChild(p);
+      items.push({ el: el, path: p, kind: kind, data: data, o: origin, word: /word/.test(el.getAttribute('class') || ''), dash: kind === 'line' && /axis|ray-first/.test(src.getAttribute('class') || '') });
+    }
+    function lineData(l) { return [+l.getAttribute('x1'), +l.getAttribute('y1'), +l.getAttribute('x2'), +l.getAttribute('y2')]; }
+    Array.prototype.forEach.call(clean.children, function (el) {
+      var tag = el.tagName.toLowerCase(), cl = el.getAttribute('class') || '', o = /orb-start/.test(cl) ? ORIGIN.nw : /word/.test(cl) ? ORIGIN.word : ORIGIN.hub;
+      if (tag === 'path') {
+        var rings = el.getAttribute('d').split(/Z/i).map(function (sp) { var n = nums(sp.replace(/[ML]/gi, ' ')), pts = []; for (var i = 0; i + 1 < n.length; i += 2) pts.push([n[i], n[i + 1]]); return pts; }).filter(function (r) { return r.length > 2; }).map(ring);
+        add(el, el, 'fill', rings, o);
+      } else if (tag === 'polygon') {
+        var n = nums(el.getAttribute('points')), pts = []; for (var i = 0; i < n.length; i += 2) pts.push([n[i], n[i + 1]]);
+        add(el, el, 'fill', [ring(pts)], o);
+      } else if (tag === 'circle') add(el, el, 'fill', circle(el), o);
+      else if (tag === 'line') add(el, el, 'line', lineData(el), o);
+      else if (tag === 'g') Array.prototype.forEach.call(el.children, function (c) {
+        if (c.tagName.toLowerCase() === 'line') add(el, c, 'line', lineData(c), o); else add(el, c, 'fill', circle(c), o);
+      });
+    });
+
+    var anim = null, t00 = null;
+    function now() {
+      if (!anim && clean.querySelector('.orb-core').getAnimations) anim = clean.querySelector('.orb-core').getAnimations()[0] || null;
+      if (anim && anim.currentTime != null) return (anim.currentTime / 1000) % D;
+      if (t00 === null) t00 = performance.now();
+      return ((performance.now() - t00) / 1000) % D;
+    }
+    var fade = 1, tNow = 0, depth = 0;
+    function put(x, y) {            /* shifted position of one point */
+      var dx = 0, dy = 0;
+      if (depth > 0) { dx = depth * 15 * Math.sin(x / 95 + tNow * 5.2); dy = depth * 12 * Math.sin(x / 60 - tNow * 4.1 + y / 45); }   /* shimmer while still under water */
+      for (var i = 0; i < SRC.length; i++) {
+        var tau = tNow - SRC[i][2]; if (tau <= 0) continue;
+        var X = x - SRC[i][0], Y = y - SRC[i][1], r = Math.sqrt(X * X + Y * Y), s = SPEED * tau - r;
+        if (s <= 0 || r < 1e-6) continue;
+        var g = AMP * SRC[i][3] * Math.sin(K * s) * (1 - Math.exp(-s / 50)) * Math.exp(-s / TRAIN) * Math.exp(-tau / DECAY) / Math.sqrt(1 + r / R0) / Math.sqrt(r * r + 1600);
+        dx += g * X; dy += g * Y;
+      }
+      return (x + dx * fade).toFixed(2) + ' ' + (y + dy * fade).toFixed(2);
+    }
+    function render() {
+      for (var k = 0; k < items.length; k++) {
+        var it = items[k], cs = getComputedStyle(it.el), op = +cs.opacity;
+        if (!(op > 0)) { it.path.setAttribute('d', ''); continue; }
+        it.path.setAttribute('opacity', op); depth = it.word ? 1 - op : 0;
+        var m = cs.transform && cs.transform !== 'none' ? nums(cs.transform.replace(/[^\d.,e\s-]/gi, '')) : null, ox = it.o[0], oy = it.o[1];
+        var W = function (x, y) { if (!m) return put(x, y); var u = x - ox, v = y - oy; return put(ox + m[0] * u + m[2] * v + m[4], oy + m[1] * u + m[3] * v + m[5]); };
+        var d = '';
+        if (it.kind === 'fill') {
+          for (var r = 0; r < it.data.length; r++) { var a = it.data[r]; d += 'M' + W(a[0], a[1]); for (var i = 2; i < a.length; i += 2) d += 'L' + W(a[i], a[i + 1]); d += 'Z'; }
+        } else {
+          var L = Math.hypot(it.data[2] - it.data[0], it.data[3] - it.data[1]), a0 = 0, a1 = L;
+          if (it.dash) { var da = parseFloat(cs.strokeDasharray) || 0, off = parseFloat(cs.strokeDashoffset) || 0; a0 = Math.max(0, -off); a1 = Math.min(L, a0 + da); }
+          var n = Math.max(1, Math.ceil((a1 - a0) / STEP)), ux = (it.data[2] - it.data[0]) / L, uy = (it.data[3] - it.data[1]) / L;
+          for (var j = 0; j <= n; j++) { var q = a0 + (a1 - a0) * j / n; d += (j ? 'L' : 'M') + W(it.data[0] + ux * q, it.data[1] + uy * q); }
+        }
+        it.path.setAttribute('d', d);
+      }
+    }
+    /* menu items: same "still under water" shimmer as the word mark, driven by their own opacity */
+    var mItems = Array.prototype.map.call(svg.querySelectorAll('.mi-in'), function (el, i) {
+      var f = svg.getElementById ? svg.querySelector('#wf' + i) : null;
+      return { el: el, turb: f.querySelector('feTurbulence'), disp: f.querySelector('feDisplacementMap'), url: 'url(#wf' + i + ')', on: false };
+    });
+    function shimmerMenu() {
+      var w = performance.now() / 1000;
+      for (var i = 0; i < mItems.length; i++) {
+        var m = mItems[i], d = 1 - (+getComputedStyle(m.el).opacity || 0);
+        if (d > 0.01) {
+          if (!m.on) { m.el.setAttribute('filter', m.url); m.on = true; }
+          m.disp.setAttribute('scale', (60 * d).toFixed(2));
+          m.turb.setAttribute('baseFrequency', (0.011 + 0.0025 * Math.sin(w * 2.6 + i)).toFixed(4) + ' ' + (0.045 + 0.012 * Math.sin(w * 3.9 + i * 1.7)).toFixed(4));
+        } else if (m.on) { m.el.removeAttribute('filter'); m.on = false; }
+      }
+    }
+    /* skip the intro: when coming back from a sub page (#menu), with reduced motion, or on a click / key press */
+    function skip() { (document.getAnimations ? document.getAnimations() : []).forEach(function (a) { try { a.finish(); } catch (e) {} }); }
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (location.hash === '#menu' || reduce) { skip(); document.addEventListener('DOMContentLoaded', skip); }
+    svg.addEventListener('click', function (e) { if (!e.target.closest('a')) skip(); });
+    window.addEventListener('keydown', function (e) { if (e.key === 'Escape' || e.key === ' ' || e.key === 'Tab') skip(); });
+    var shown = false;
+    function frame() {
+      shimmerMenu();
+      tNow = now();
+      var active = tNow >= T0 && tNow < T1;
+      if (active !== shown) { shown = active; wave.style.display = active ? '' : 'none'; clean.style.visibility = active ? 'hidden' : ''; }
+      if (active) { var f = (T1 - tNow) / (T1 - FADE0); f = f > 1 ? 1 : f; fade = f * f * (3 - 2 * f); render(); }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  })();
+  ]]></script>
+</svg>
+<a class="legal" href="impressum.html">Impressum</a>
+</body></html>
