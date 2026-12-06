@@ -1,24 +1,43 @@
 /* Two-click YouTube embeds: until someone clicks "play", nothing is requested from YouTube or Google.
-   Videos are then loaded from youtube-nocookie.com (privacy-enhanced mode). The choice is not stored. */
+   Videos are then loaded from youtube-nocookie.com (privacy-enhanced mode). The choice is not stored.
+   Only one video plays at a time: when one starts, all others are paused. */
 (function () {
   var boxes = Array.prototype.slice.call(document.querySelectorAll('.yt'));
   if (!boxes.length) return;
+  var YT = 'https://www.youtube-nocookie.com';
   var all = false;
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+
+  function frames() { return Array.prototype.slice.call(document.querySelectorAll('.yt iframe')); }
+  function send(f, msg) { msg.channel = 'widget'; try { f.contentWindow.postMessage(JSON.stringify(msg), YT); } catch (e) {} }
+  function pauseOthers(current) {
+    frames().forEach(function (f) { if (f !== current) send(f, { event: 'command', func: 'pauseVideo', args: [] }); });
+  }
+
+  /* the player reports its state; state 1 = playing */
+  window.addEventListener('message', function (e) {
+    if (e.origin !== YT) return;
+    var d; try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (x) { return; }
+    var playing = d && ((d.event === 'onStateChange' && d.info === 1) || (d.event === 'infoDelivery' && d.info && d.info.playerState === 1));
+    if (!playing) return;
+    var src = frames().filter(function (f) { return f.contentWindow === e.source; })[0];
+    if (src) pauseOthers(src);
+  });
 
   function load(box) {
     var id = box.getAttribute('data-id');
     if (!id || box.querySelector('iframe')) return;
     var f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?rel=0' + (all ? '' : '&autoplay=1');
+    f.src = YT + '/embed/' + encodeURIComponent(id) + '?rel=0&enablejsapi=1&origin=' + encodeURIComponent(location.origin) + (all ? '' : '&autoplay=1');
     f.title = box.getAttribute('data-title') || 'YouTube-Video';
     f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
     f.allowFullscreen = true;
     f.referrerPolicy = 'strict-origin-when-cross-origin';
-    f.loading = 'lazy';
+    f.addEventListener('load', function () { send(f, { event: 'listening', id: id }); });
     box.innerHTML = '';
     box.appendChild(f);
+    if (!all) pauseOthers(f);
   }
 
   var hasVideo = false;
